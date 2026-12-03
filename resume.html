@@ -34,6 +34,18 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+    <style>
+      .resume-logo {
+        height: 45px;          /* Fixed height */
+        width: auto;           /* Maintain aspect ratio */
+        background: white;     /* White background for logos */
+        padding: 2px;          /* Inner spacing */
+        border-radius: 7px;    /* Rounded corners */
+        margin-right: 15px;    /* Space between logo and text */
+        flex-shrink: 0;        /* Prevents logo from squishing on mobile */
+      }
+    </style>
+
 </head>
 
 <body class="resume-page">
@@ -53,7 +65,6 @@
           <li><a href="resume.html" class="active">Resume</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="forfun.html">For Fun</a></li>
-          <!-- <li><a href="contact.html">Contact</a></li> -->
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -70,17 +81,6 @@
 
 <main class="main">
 
-    <style>
-      .resume-logo {
-        height: 45px;          /* Fixed height */
-        width: auto;           /* Maintain aspect ratio */
-        background: white;     /* White background for logos */
-        padding: 2px;          /* Inner spacing */
-        border-radius: 7px;    /* Rounded corners */
-        margin-right: 15px;    /* Space between logo and text */
-        flex-shrink: 0;        /* Prevents logo from squishing on mobile */
-      }
-    </style>
 
     <section id="resume" class="resume section">
 
@@ -108,7 +108,7 @@
                   <h4>Ph.D. in Control Systems</h4>
                   <h5>Oct 2026 - Present</h5>
                   <p class="institution d-flex align-items-center">
-                    <!-- Add the TU/e logo here when its asset path is available. -->
+                    <img src="assets/img/resume/TUe.png" alt="TU/e Logo" class="resume-logo">
                     <em>Eindhoven University of Technology (TU/e), the Netherlands</em>
                   </p>
                 </article>
@@ -163,10 +163,96 @@
               </div>
             </div>
 
+          </div>  
+
+          <div class="col-lg-6">
+            <div class="resume-item" data-aos="fade-up" data-aos-delay="100">
+              <h3 class="resume-title">Professional Experience</h3>
+
+              <div class="resume-content">
+                <article class="experience-item">
+                  <h4>Robotics Software Intern</h4>
+                  <h5>May 2025 - Aug 2025</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/Airbus.png" alt="Airbus Logo" class="resume-logo">
+                    <em>Airbus (Industrialization Team), Bangalore</em>
+                  </p>
+                  <ul>
+                    <li>Non-planar Coverage Path Planning (CPP) using cylindrical Gaussian parameterization and cavity avoidance</li>
+                    <li>Trained an RL policy in Isaac Lab for UR10 reaching, minimizing jerk for hardware deployment</li>
+                    <li>Automated STL-to-URDF conversion by inferring joint axes and kinematic topologies</li>
+                  </ul>
+                </article>
+
+                <article class="experience-item">
+                  <h4>Summer Research Intern</h4>
+                  <h5>May 2023 - Aug 2023</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>Indian Institute of Science (Dept. of EE)</em>
+                  </p>
+                  <ul>
+                    <li>Deployed RL-based crossing-order prediction for multi-robot intersections on Pololu platforms</li>
+                    <li>Led hardware validation, optimizing communication and throughput to mirror simulation benchmarks</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+
             <br>
+            <div class="resume-item">
+              <h3 class="resume-title">Leadership & Service</h3>
+              <div class="resume-content">                
+                <article class="resume-item">
+                  <h4>Graduate Teaching Assistant</h4>
+                  <h5>Jan 2025 - May 2025</h5>
+                  <p class="company" style="display: flex; align-items: center; gap: 12px;">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>Indian Institute of Science (IISc)</em>
+                  </p>
+                  <ul>
+                    <li>Conducted tutorial sessions on Applied Linear & Non-Linear Control, covering Lyapunov stability, LQR, CLF, Backstepping, SMC, and MRAC</li>
+                    <li>Evaluated assignments and examinations, providing detailed technical feedback to students</li>
+                  </ul>
+                </article>
+
+                <article class="experience-item">
+                  <h4>Student Organizer, Open Day</h4>
+                  <h5>Mar 2025</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>RBCCPS, IISc Bangalore</em>
+                  </p>
+                  <ul>
+                    <li>Designed and deployed interactive robotics exhibits for 5,000+ visitors to demonstrate the fundamentals of Cyber-Physical Systems.</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-width research projects -->
+          <div class="col-12">
             <div class="resume-item" data-aos="fade-up">
               <h3 class="resume-title">Selected Research Projects</h3>
               <div class="resume-content">
+                <!-- Ongoing PhD research -->
+                <article class="experience-item">
+                  <h4>Safe and Resilient Learning-Based Control (PhD Research)</h4>
+                  <h5>Oct 2026 - Present</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/TUe.png" alt="TU/e Logo" class="resume-logo">
+                    <em>Eindhoven University of Technology (TU/e), Dynamics &amp; Control Group</em>
+                  </p>
+                  <p><strong>Advisors:</strong> Nathan van de Wouw, Carlos Murguia, and Fahim Shakib</p>
+                  <p>Developing control methodologies for dynamical systems operating under uncertainty and adversarial disturbances, combining physics-based knowledge with data-driven learning.</p>
+                  <ul>
+                    <li>Exploring direct parameterizations of stabilizing and safety-preserving controllers to enable performance optimization under formal guarantees.</li>
+                    <li>Investigating controller-dependent uncertainty and distribution shifts, with the aim of reducing conservatism in robust safety and performance analysis.</li>
+                    <li>Studying data-driven and learning-based approaches to uncertainty propagation and resilient control.</li>
+                  </ul>
+                </article>
+
                 <article class="experience-item">
                   <h4>Physics-Informed Spatio-Temporal Safety Tubes for Multi-Agent Systems</h4>
                   <h5>Jan 2026 - Jul 2026</h5>
@@ -243,72 +329,6 @@
 
               </div>
             </div>
-          </div>  
-
-          <div class="col-lg-6">
-            <div class="resume-item" data-aos="fade-up" data-aos-delay="100">
-              <h3 class="resume-title">Professional Experience</h3>
-
-              <div class="resume-content">
-                <article class="experience-item">
-                  <h4>Robotics Software Intern</h4>
-                  <h5>May 2025 - Aug 2025</h5>
-                  <p class="company d-flex align-items-center">
-                    <img src="assets/img/resume/Airbus.png" alt="Airbus Logo" class="resume-logo">
-                    <em>Airbus (Industrialization Team), Bangalore</em>
-                  </p>
-                  <ul>
-                    <li>Non-planar Coverage Path Planning (CPP) using cylindrical Gaussian parameterization and cavity avoidance</li>
-                    <li>Trained an RL policy in Isaac Lab for UR10 reaching, minimizing jerk for hardware deployment</li>
-                    <li>Automated STL-to-URDF conversion by inferring joint axes and kinematic topologies</li>
-                  </ul>
-                </article>
-
-                <article class="experience-item">
-                  <h4>Summer Research Intern</h4>
-                  <h5>May 2023 - Aug 2023</h5>
-                  <p class="company d-flex align-items-center">
-                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
-                    <em>Indian Institute of Science (Dept. of EE)</em>
-                  </p>
-                  <ul>
-                    <li>Deployed RL-based crossing-order prediction for multi-robot intersections on Pololu platforms</li>
-                    <li>Led hardware validation, optimizing communication and throughput to mirror simulation benchmarks</li>
-                  </ul>
-                </article>
-              </div>
-            </div>
-
-            <br>
-            <div class="resume-item">
-              <h3 class="resume-title">Leadership & Service</h3>
-              <div class="resume-content">                
-                <article class="resume-item">
-                  <h4>Graduate Teaching Assistant</h4>
-                  <h5>Jan 2025 - May 2025</h5>
-                  <p class="company" style="display: flex; align-items: center; gap: 12px;">
-                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
-                    <em>Indian Institute of Science (IISc)</em>
-                  </p>
-                  <ul>
-                    <li>Conducted tutorial sessions on Applied Linear & Non-Linear Control, covering Lyapunov stability, LQR, CLF, Backstepping, SMC, and MRAC</li>
-                    <li>Evaluated assignments and examinations, providing detailed technical feedback to students</li>
-                  </ul>
-                </article>
-
-                <article class="experience-item">
-                  <h4>Student Organizer, Open Day</h4>
-                  <h5>Mar 2025</h5>
-                  <p class="company d-flex align-items-center">
-                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
-                    <em>RBCCPS, IISc Bangalore</em>
-                  </p>
-                  <ul>
-                    <li>Designed and deployed interactive robotics exhibits for 5,000+ visitors to demonstrate the fundamentals of Cyber-Physical Systems.</li>
-                  </ul>
-                </article>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -347,7 +367,6 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
