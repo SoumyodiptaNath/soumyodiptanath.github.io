@@ -86,7 +86,7 @@
 
       <div class="container section-title" data-aos="fade-up">
         <h2>Resume</h2>
-        <p>Robotics Researcher with a strong foundation in formal safety, optimal control, and multi-agent systems. Proven track record of deploying complex algorithms on physical hardware including industrial arms and drone swarms.</p>
+        <p>PhD Candidate in Control Systems at Eindhoven University of Technology (TU/e), working at the intersection of control theory, robotics, and machine learning, with a focus on safe and reliable autonomous systems.</p>
       
         <br>
         <div class="cta-group">
@@ -105,21 +105,30 @@
 
               <div class="resume-content">                
                 <article class="education-item">
+                  <h4>Ph.D. in Control Systems</h4>
+                  <h5>Oct 2026 - Present</h5>
+                  <p class="institution d-flex align-items-center">
+                    <!-- Add the TU/e logo here when its asset path is available. -->
+                    <em>Eindhoven University of Technology (TU/e), the Netherlands</em>
+                  </p>
+                </article>
+
+                <article class="education-item">
                   <h4>M.Tech in Robotics and Autonomous Systems</h4>
-                  <h5>2024 - Ongoing</h5>
+                  <h5>Aug 2024 - Jul 2026</h5>
                   <p class="institution d-flex align-items-center">
                     <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
                     <em>Indian Institute of Science (IISc), Bangalore</em>
                   </p>
-                  <p><strong>CGPA:</strong> 9.40/10</p>
-                  <p><strong>Thesis:</strong> <em>Optimal Trajectory Synthesis via Probabilistic Segmentation and Multi-Expert Switching for Autonomous Racing</em></p>
+                  <p><strong>CGPA:</strong> 9.60/10</p>
+                  <p><strong>Thesis:</strong> <em>Multi-Expert Regimes Gaussian Ensemble for Safe Trajectory</em></p>
                   <p><strong>Advisor:</strong> Prof. Pushpak Jagtap</p>
                   <p><strong>Relevant coursework:</strong> Linear & Non-Linear Control, Formal Control Methods, <br>Imitation Learning, Embedded Systems, Motion Planning, Robotics Perception, Foundation of Robotics & Machine Learning.</p> 
                 </article>
 
                 <article class="education-item">
-                  <h4>B.E. in Electronics & Telecommunication</h4>
-                  <h5>2020 - 2024</h5>
+                  <h4>B.E. in Electronics &amp; Telecommunication Engineering</h4>
+                  <h5>Aug 2020 - Jul 2024</h5>
                   <p class="institution d-flex align-items-center">
                     <img src="assets/img/resume/JU.png" alt="Jadavpur Univ Logo" class="resume-logo">
                     <em>Jadavpur University, Kolkata</em>
@@ -132,12 +141,12 @@
                 
                 <article class="education-item">
                   <h4>Class XII - Central Board of Secondary Education (CBSE)</h4>
-                  <h5>2020</h5>
+                  <h5>Apr 2018 - Mar 2020</h5>
                   <p class="institution d-flex align-items-center">
                     <img src="assets/img/resume/LSA.jpg" alt="LSA Logo" class="resume-logo">
                     <em>Lakshmipat Singhania Academy, Kolkata</em>
                   </p>
-                  <p><strong>Percentage:</strong> 94.12 %</p>
+                  <p><strong>Percentage:</strong> 94.17 %</p>
                   <p><strong>Highlights:</strong> JEE Advanced (AIR) - 5702 | WBJEE Rank - 135</p>
                   <p><strong>Relevant coursework:</strong> Physics, Chemistry, Mathematics & Computer Science.</p>
                 </article>
@@ -153,6 +162,87 @@
                 </article>
               </div>
             </div>
+
+            <br>
+            <div class="resume-item" data-aos="fade-up">
+              <h3 class="resume-title">Selected Research Projects</h3>
+              <div class="resume-content">
+                <article class="experience-item">
+                  <h4>Physics-Informed Spatio-Temporal Safety Tubes for Multi-Agent Systems</h4>
+                  <h5>Jan 2026 - Jul 2026</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>IISc Bangalore</em>
+                  </p>
+                  <p><strong>Advisor:</strong> Prof. Pushpak Jagtap, RBCCPS</p>
+                  <ul>
+                    <li>Built a hybrid physics-ML safety framework using PINNs to synthesize Spatio-Temporal Tubes.</li>
+                    <li>Encoded collision avoidance, Lipschitz constraints, and formation criteria into loss functions.</li>
+                    <li>Provided model-free formal safety guarantees under uncertainty without trajectory optimization.</li>
+                  </ul>
+                </article>
+
+                <article class="experience-item">
+                  <h4>Multi-Expert Regimes Gaussian Ensemble for Safe Trajectory (M.Tech Thesis)</h4>
+                  <h5>Aug 2025 - Jul 2026</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>IISc Bangalore</em>
+                  </p>
+                  <p><strong>Advisor:</strong> Prof. Pushpak Jagtap, RBCCPS</p>
+                  <ul>
+                    <li>Formulated hierarchical control using Gaussian Mixture Models (GMMs) and dynamic programming for optimal regime switching.</li>
+                    <li>Synthesized constraint-satisfying trajectories from sub-optimal demonstrations.</li>
+                    <li>Validated on F1Tenth hardware and F1Tenth Gym ROS simulation.</li>
+                  </ul>
+                </article>
+
+                <article class="experience-item">
+                  <h4>SwarmPass: Safe Swarm Traversal via C3BF &amp; HOCBF</h4>
+                  <h5>Aug 2025 - Dec 2025</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>IISc Bangalore</em>
+                  </p>
+                  <p><strong>Advisor:</strong> Prof. Jishnu Keshavan, Dept. of Mechanical Engineering</p>
+                  <ul>
+                    <li>Developed a resilient framework for quadrotor swarms to traverse bottlenecks.</li>
+                    <li>Implemented real-time safety filters using Collision-Cone and High-Order Control Barrier Functions via Quadratic Programs.</li>
+                    <li>Validated on the Crazyflie 2.1 platform in PyBullet.</li>
+                  </ul>
+                </article>
+
+                <article class="experience-item">
+                  <h4>SafeDMP: Formal Safety with Dynamic Movement Primitives</h4>
+                  <h5>Feb 2025 - Sep 2025</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>IISc Bangalore</em>
+                  </p>
+                  <p><strong>Advisor:</strong> Prof. Ravi Prakash, RBCCPS</p>
+                  <ul>
+                    <li>Integrated learning from demonstration with formal safety constraints using Spatio-Temporal Tubes.</li>
+                    <li>Derived closed-form feedback laws bypassing QP solvers (99.97% faster, 48% less memory).</li>
+                    <li>Deployed on hardware and Isaac Sim; accepted at ICRA 2026 and the CoRL 2025 SRRL Workshop.</li>
+                  </ul>
+                </article>
+
+                <article class="experience-item">
+                  <h4>RobotConga: Leader-Follower Sequential Path Following</h4>
+                  <h5>Aug 2024 - Dec 2024</h5>
+                  <p class="company d-flex align-items-center">
+                    <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
+                    <em>IISc Bangalore</em>
+                  </p>
+                  <p><strong>Advisor:</strong> Prof. Shishir N Y, RBCCPS</p>
+                  <ul>
+                    <li>Designed a leader-follower controller using spatial displacement for precise inter-agent spacing and real-time trajectory updates.</li>
+                    <li>Validated on TurtleBot3 and Laikago using ROS2, Gazebo, and PyBullet.</li>
+                  </ul>
+                </article>
+
+              </div>
+            </div>
           </div>  
 
           <div class="col-lg-6">
@@ -162,15 +252,15 @@
               <div class="resume-content">
                 <article class="experience-item">
                   <h4>Robotics Software Intern</h4>
-                  <h5>Feb 2025 - Sept 2025</h5>
+                  <h5>May 2025 - Aug 2025</h5>
                   <p class="company d-flex align-items-center">
                     <img src="assets/img/resume/Airbus.png" alt="Airbus Logo" class="resume-logo">
                     <em>Airbus (Industrialization Team), Bangalore</em>
                   </p>
                   <ul>
-                    <li>Coverage Path Planning for non-planar surfaces using Gaussian surface parameterization and cylindrical coordinates</li>
-                    <li>Reinforcement learning–based UR10 goal reaching in Isaac Lab with reward shaping for reduced joint jerk</li>
-                    <li>Nearest-neighbor pipeline for automated STL-to-URDF conversion via joint axis and origin inference</li>
+                    <li>Non-planar Coverage Path Planning (CPP) using cylindrical Gaussian parameterization and cavity avoidance</li>
+                    <li>Trained an RL policy in Isaac Lab for UR10 reaching, minimizing jerk for hardware deployment</li>
+                    <li>Automated STL-to-URDF conversion by inferring joint axes and kinematic topologies</li>
                   </ul>
                 </article>
 
@@ -183,7 +273,7 @@
                   </p>
                   <ul>
                     <li>Deployed RL-based crossing-order prediction for multi-robot intersections on Pololu platforms</li>
-                    <li>High-speed communication design for noise-robust policy deployment with near-simulation performance</li>
+                    <li>Led hardware validation, optimizing communication and throughput to mirror simulation benchmarks</li>
                   </ul>
                 </article>
               </div>
@@ -195,13 +285,13 @@
               <div class="resume-content">                
                 <article class="resume-item">
                   <h4>Graduate Teaching Assistant</h4>
-                  <h5>Aug 2025 - Dec 2025</h5>
+                  <h5>Jan 2025 - May 2025</h5>
                   <p class="company" style="display: flex; align-items: center; gap: 12px;">
                     <img src="assets/img/resume/IISc_BW.jpg" alt="IISc Logo" class="resume-logo">
                     <em>Indian Institute of Science (IISc)</em>
                   </p>
                   <ul>
-                    <li>Conducted tutorial sessions on Applied Linear & Non-Linear Control, covering Lyapunov Stability, LQR, CLF, and Backstepping</li>
+                    <li>Conducted tutorial sessions on Applied Linear & Non-Linear Control, covering Lyapunov stability, LQR, CLF, Backstepping, SMC, and MRAC</li>
                     <li>Evaluated assignments and examinations, providing detailed technical feedback to students</li>
                   </ul>
                 </article>
